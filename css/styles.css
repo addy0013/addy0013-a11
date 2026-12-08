@@ -227,6 +227,18 @@ form {
   border: 0;
 }
 
+/* Keeping the video responsive at a 16:9 ratio */
+.video-embed {
+  aspect-ratio: 16 / 9;
+}
+
+.video-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 
 /* Creating media query with breakpoints */
 /* breakpoint at 746px */
