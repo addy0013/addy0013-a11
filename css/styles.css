@@ -239,6 +239,21 @@ form {
   border: 0;
 }
 
+.faq details {
+  padding: var(--space-sm);
+  border: 1px solid var(--secondary);
+}
+
+.faq details + details {
+  margin-top: var(--space-sm);
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--primary);
+}
+
 
 /* Creating media query with breakpoints */
 /* breakpoint at 746px */
